@@ -1,0 +1,21 @@
+name: KitsPlugin
+version: 1.1.0
+main: me.kits.KitsPlugin
+api-version: '26.3'
+description: Rank / shard-shop kits with in-game editor
+softdepend: [LuckPerms, ShopPlugin]
+commands:
+  kits:
+    description: Open the kits menu
+    usage: /kits
+  kit:
+    description: Claim a kit directly
+    usage: /kit <name>
+  kitadmin:
+    description: Create / edit / delete kits and their items
+    usage: /kitadmin help
+    aliases: [kitedit]
+    permission: kits.admin
+permissions:
+  kits.admin:
+    default: op

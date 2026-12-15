@@ -1,0 +1,22 @@
+# The kits themselves live in kits.yml and are edited in-game with /kitadmin.
+# This file only holds the menu title and the messages.
+
+title: "<dark_gray>Kits"
+
+# A shard-shop "voucher" item is recognised by its name (set per kit with /kitadmin set <kit> voucher <name>)
+# AND by a lore line containing this text. Put the same line in the lore of the item in shop.yml.
+voucher-marker: "Right-click to unlock"
+
+messages:
+  no-rank: "<red>You need the <white>%rank%</white> rank to claim the <white>%kit%</white> kit."
+  not-unlocked: "<red>You have to buy the <white>%kit%</white> kit from <white>/shardshop</white> first."
+  cooldown: "<red>You can claim <white>%kit%</white> again in <white>%time%</white>."
+  already-claimed: "<red>You already claimed the <white>%kit%</white> kit (one time only)."
+  claimed: "<green>You claimed the <white>%kit%</white> kit!"
+  inventory-full: "<yellow>Your inventory was full, some items were dropped at your feet."
+  unlocked: "<green>You unlocked the <white>%kit%</white> kit! Open <white>/kits</white> to claim it."
+  already-unlocked: "<yellow>You already unlocked the <white>%kit%</white> kit."
+  sell-blocked: "<red>Kit items can't be sold."
+  unknown-kit: "<red>That kit doesn't exist."
+  reloaded: "<green>Kits reloaded."
+  players-only: "Players only."

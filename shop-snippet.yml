@@ -1,0 +1,25 @@
+# Paste these two items inside "shardshop: -> items:" in plugins/ShopPlugin/shop.yml
+# (same indentation as crystal_axe / crystal_pickaxe), then run /shop reload or restart.
+#
+# IMPORTANT:
+#  - "name" without the colors must equal the kit's voucher name  (Epic Kit / Legend Kit)
+#  - the lore must contain the line "Right-click to unlock" (the voucher-marker in KitsPlugin config.yml)
+#  - the shard price here is the REAL price. Keep it equal to what you set with /kitadmin set <kit> price
+
+    epic_kit:
+      material: ENDER_EYE
+      name: "<light_purple>Epic Kit"
+      lore:
+        - "<gray>Permanent unlock - claim it from /kits"
+        - "<yellow>Right-click to unlock"
+      shards: 2500
+      single: true
+
+    legend_kit:
+      material: NETHER_STAR
+      name: "<gold>Legend Kit"
+      lore:
+        - "<gray>Permanent unlock - claim it from /kits"
+        - "<yellow>Right-click to unlock"
+      shards: 10000
+      single: true
